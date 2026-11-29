@@ -1,6 +1,6 @@
-# 4-Bit Unsigned Array Multiplier in SystemVerilog
+# 4-Bit Unsigned Array Multiplier
 
-[Open the interactive lab on GitHub Pages](https://thinh-2149.github.io/systemverilog-array-multiplier/)
+[Open the interactive lab on GitHub Pages](https://thinh-2149.github.io/4-bit-array-multiplier/)
 
 Inspect four weighted partial products and the additions that create an eight-bit result.
 
